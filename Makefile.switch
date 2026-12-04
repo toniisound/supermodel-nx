@@ -93,6 +93,7 @@ SOURCES_CXX := \
 	Src/Graphics/Render2D.cpp \
 	Src/Model3/TileGen.cpp \
 	Src/Model3/Model3.cpp \
+	Src/Model1/I8251.cpp \
 	Src/CPU/PowerPC/ppc.cpp \
 	Src/Model3/SoundBoard.cpp \
 	Src/Sound/SCSP.cpp \
